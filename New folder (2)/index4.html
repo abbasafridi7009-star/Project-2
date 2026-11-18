@@ -1,0 +1,77 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        div {
+            width: 100px;
+            height: 100px;
+            border: 2px solid rgb(0, 0, 0);
+        }
+
+        .hidden-box {
+            display: none;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h3>this is jquery</h3>
+
+    <div id="div1" class="hidden-box" style="background-color: rgb(146, 255, 127);">div1</div>
+    <div id="div2" class="hidden-box" style="background-color: rgb(127, 180, 255);">div2</div>
+    <div id="div3" class="hidden-box" style="background-color: rgba(73, 0, 231, 0.878);">div3</div>
+    <div id="div4" class="hidden-box" style="background-color: aquamarine;">div4</div>
+    <div id="div5" class="hidden-box" style="background-color: rgb(214, 53, 0);">div5</div>
+    <div id="div6" class="hidden-box" style="background-color: rgb(251, 255, 0);">div6</div>
+
+    <button id="fadein">fade in</button>
+
+    <div id="div7" style="background-color: rgb(146, 255, 127);">div7</div>
+    <div id="div8" style="background-color: rgb(127, 180, 255);">div8</div>
+    <div id="div9" style="background-color: rgba(73, 0, 231, 0.878);">div9</div>
+    <div id="div10" style="background-color: aquamarine;">div10</div>
+    <div id="div11" style="background-color: rgb(214, 53, 0);">div11</div>
+    <div id="div12" style="background-color: rgb(255, 255, 0);">div12</div>
+
+    <button id="fadeout">fade out</button>
+
+    <script>
+        $(document).ready(function () {
+
+            $("#fadein").click(function () {
+                $("#div1").fadeIn("slow");
+                $("#div2").fadeIn("fast");
+                $("#div3").fadeIn("200");
+                $("#div4").fadeIn("2000");
+                $("#div5").fadeIn("1500");
+                $("#div6").fadeIn("100");
+            });
+
+            $("#fadeout").click(function () {
+                $("#div7").fadeOut("slow");
+                $("#div8").fadeOut("fast");
+                $("#div9").fadeOut("200");
+                $("#div10").fadeOut("2000");
+                $("#div11").fadeOut("1500");
+                $("#div12").fadeOut("100");
+            });
+
+        });
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

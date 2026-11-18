@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<style>
+    #show{
+        display: flex;
+        justify-content:center;
+        align-items: center;
+        padding: 30px;
+        column-gap: 20px;
+        row-gap: 20px;
+    }
+    ing{
+        height: 300px;
+        width: 250px;
+        object-fit: cover;
+        object-position: top;
+
+    }
+    .box{
+        width: 300px;
+        height: 250px;
+        border: 5px solid black;
+        overflow-y: scroll;
+        padding: 1.5%;
+
+    }
+    ::-webkit-scrollbar{
+        display:none;
+    }
+</style>
+
+
+
+<body>
+
+    <input type="text" placeholder="Enter Recipe">
+    <button onclick="getdata()">search</button>
+
+    <div id="show">
+
+    </div>
+</body>
+<script src="index.js"></script>
+</html>

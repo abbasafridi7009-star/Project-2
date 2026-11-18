@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Modal</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<style>
+    .modal-body{
+        background-color: rgba(5, 95, 5, 0.89);
+    }
+    .btn {
+        color: rgba(70, 38, 1, 0.925);
+    }
+    .container{
+        margin-top: 50px;
+        background-color: rgb(203, 235, 87);
+        font-family: Georgia, 'Times New Roman', Times, serif;
+        font-size: initial,
+
+    }
+    .modal-dialog{
+        color: rgba(68, 2, 2, 0.801);
+    }
+    
+</style>
+
+<body>
+
+    <div class="container mt-3 border border-3 p-3">
+
+        <button class="btn btn-secondary mt-5" data-bs-toggle="modal" data-bs-target="#myModal">Register</button>
+    </div>
+
+    <div class="modal fade" id="myModal" tabindex="-1">
+
+        <div class="modal-dialog">
+
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title">Modal Header</h5>
+
+                    <button type="button" class="btn-close" data-bs-dismiss="modal">
+                    </button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <p sytle="text-align: justify;">
+                        Lorem ipsum dolor sit amet consectetur
+                        adipisicing elit. Blanditiis doloremque
+                       otam laboriosam fugit, eum molestiae sapiente
+                        ab cumque voluptatibus provident.
+                        Laboriosam, temporibus nobis.
+                    </p>
+
+                </div>
+
+                <div class="modal-footer">
+
+                    <button class="btn btn-danger" data-bs-dismiss="modal">
+                        Close
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jqury</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+
+    <h1>jquery syntax</h1>
+    
+
+    <h5>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Facere natus consequuntur ut ipsam dicta dolor, praesentium consequatur similique voluptate iste officiis saepe non sapiente quaerat, cum, cupiditate aut earum alias Lorem ipsum dolor sit amet consectetur adipisicing elit. Modi voluptas optio cumque dolorem laudantium, deleniti voluptatem corporis quibusdam ullam odio magni doloribus dolor voluptatibus quos culpa neque perferendis qui consectetur</h5>
+
+    <button class="btn btn-primary m-5 " id="mybutton">hide me </button>
+    <button class="mybutton1 btn btn-info m-5">show me </button>
+
+<div>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptates, neque consequuntur nulla aperiam illum in animi eveniet aliquid adipisci corrupti nobis repellat ipsa, voluptatibus voluptate nostrum pariatur quis inventore minus?</p>
+</div>
+
+<button type="button" id="alert" class="btn btn-dark">Alert</button>
+<button id="toggel" class="btn btn-warning">toggel</button>
+<button id="color" class="btn btn-danger">chang color</button>
+
+
+     <script>
+        
+        $(document).ready(function(){
+            $("#mybutton").click(function(){
+          $("h5").hide()
+            });
+            $(".mybutton1").click(function(){
+                $("h5").show()
+            });
+            $("div p").css("color","blue")
+
+            $("#alert").click(function(){
+                alert("saved")
+            });
+            $("#toggel").click(function(){
+                $("p").toggle();
+            });
+
+                        $("#color").click(function(){
+                $(this).css("background color","black")
+            });
+        })
+
+    </script>
+
+</head>
+<body>
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>    
