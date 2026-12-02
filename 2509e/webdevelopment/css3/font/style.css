@@ -1,0 +1,30 @@
+#border{
+    border-style: solid;
+    border-width: 10px;
+    width: 150px;
+    text-align: center;
+    padding: 20px;
+    border-color: rgb(53, 30, 2);
+    color: black;
+    background-color: antiquewhite;
+
+    border-top-left-radius: 50px;
+    border-bottom-right-radius: 50px;
+    cursor: pointer;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#border:hover{
+    background-color: brown;
+    color: blanchedalmond;
+    border-color: rgb(255, 0, 140);
+    transition: 2s;
+
+
+    border-top-left-radius: 0px;
+    border-bottom-right-radius: 0px;
+    
+    border-top-right-radius: 50px;
+    border-bottom-left-radius: 50px;
+
+}

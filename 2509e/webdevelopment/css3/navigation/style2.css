@@ -1,0 +1,20 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+#container{
+    background-color: brown;
+    height: 120px;
+}
+nav{
+    position: absolute;
+    margin-top: 30px;
+    margin-left: 750px;
+    font-size: 40px;
+}
+nav a{
+    text-decoration: none;
+    color: blanchedalmond;
+    font-size: 30px;
+    padding: 10px;
+}

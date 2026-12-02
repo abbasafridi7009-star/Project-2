@@ -1,0 +1,10 @@
+.box{
+    width: 100%;
+    background-color: rgb(167, 54, 73);
+    color: white;
+    border-style: solid;
+    border-color: rgb(131, 6, 93);
+    border-width: 5px;
+    padding: 20px;
+    box-sizing: border-box;
+}

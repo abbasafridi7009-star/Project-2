@@ -1,0 +1,34 @@
+#a{
+    text-align:right;
+}
+
+#b{
+    text-align: center;
+}
+#c{
+    text-align: left;
+}
+#shop{
+    text-decoration: line-through;
+    color: aquamarine;
+}
+#x{
+    text-transform: capitalize;
+}
+#y{
+    text-transform: lowercase;
+}
+#z{
+    text-transform: uppercase;
+}
+#same{
+    text-align: justify;
+    text-indent: 100px;
+}
+#ws{
+    letter-spacing: 50px;
+}
+#order{
+    text-align: center;
+    color: brown;
+}

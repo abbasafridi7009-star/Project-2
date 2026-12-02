@@ -1,0 +1,12 @@
+table, th, td{
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+}
+table{
+    border-collapse: collapse;
+    border-spacing: 10px;
+}
+th, td{
+    padding: 20px;
+}

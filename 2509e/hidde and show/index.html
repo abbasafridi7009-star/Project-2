@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <script src="jquery-3.7.1.min.js"></script>
+    <style>
+    </style>
+    <script>
+$(document).ready(function(){
+    $(".hide-btn").click(function(){
+        $("img").hide(2000, function(){
+            alert("hide effect is complete")
+        });
+    });
+
+    $(".show-btn").click(function(){
+        $("img").show(2000, function(){
+            alert("show effect is complete")
+        });
+    });
+});
+
+
+    </script>
+</head>
+<body>
+   <br>
+    <img src="img/1.jpg" alt="">
+    <button type="button" class="hide-btn">hide image</button>
+    <button type="button" class="show-btn">show image</button>
+
+
+
+    <script></script>
+</body>
+</html>
